@@ -1,0 +1,17 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="orbioGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#97ECAF"/>
+      <stop offset="20%" stop-color="#86DCC8"/>
+      <stop offset="50%" stop-color="#848FDD"/>
+      <stop offset="80%" stop-color="#EBC8D6"/>
+      <stop offset="100%" stop-color="#F2E4EA"/>
+    </linearGradient>
+    <mask id="oCutout">
+      <rect width="256" height="256" fill="white"/>
+      <circle cx="128" cy="128" r="42" fill="black"/>
+    </mask>
+  </defs>
+  <rect width="256" height="256" rx="56" ry="56" fill="url(#orbioGradient)"/>
+  <circle cx="128" cy="128" r="80" fill="white" mask="url(#oCutout)"/>
+</svg>
